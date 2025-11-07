@@ -1,0 +1,111 @@
+.main-bg {
+  background: linear-gradient(120deg, #6132f5 0%, #2ab7fa 100%);
+  min-height: 100vh;
+  font-family: 'Segoe UI', 'Arial', sans-serif;
+  color: #fff;
+  padding-bottom: 60px;
+}
+.header {
+  padding: 32px 0 16px 0;
+  text-align: center;
+  background: rgba(34,24,69,0.77);
+}
+.title {
+  font-size: 2.2rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+.products-section {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+.product-card {
+  background: rgba(48,34,90,0.95);
+  border-radius: 12px;
+  width: 260px;
+  transition: box-shadow 0.2s;
+  cursor: pointer;
+  padding: 20px;
+  box-shadow: 0 4px 16px rgba(34,24,69,0.08);
+  text-align: center;
+}
+.product-card:hover {
+  box-shadow: 0 4px 30px #6132f5;
+}
+.product-img {
+  width: 120px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+.buy-box, .login-modal {
+  margin: 40px auto;
+  max-width: 440px;
+  padding: 36px 28px;
+  background: rgba(34,40,89,0.9);
+  border-radius: 18px;
+  box-shadow: 0 1px 11px #6132f5;
+}
+.input {
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 1rem;
+}
+.payments-list {
+  display: flex;
+  gap: 22px;
+  margin: 22px 0;
+}
+.payment-card {
+  background: rgba(42,183,250,0.12);
+  flex: 1;
+  border-radius: 10px;
+  padding: 16px;
+  cursor: pointer;
+  text-align: center;
+  box-shadow: 0 2px 9px #2ab7fa44;
+  border: 2px solid transparent;
+  transition: border-color 0.15s;
+}
+.payment-card.selected {
+  border-color: #6132f5;
+}
+.payment-img {
+  height: 50px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  background: #fff;
+}
+.whatsapp-box {
+  margin-top: 28px;
+  background: rgba(48,34,90,0.95);
+  padding: 18px;
+  border-radius: 11px;
+  text-align: center;
+}
+.input-payment {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+.login-btn {
+  background: #6132f5;
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  padding: 12px 28px;
+  border-radius: 6px;
+  margin-top: 16px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.login-btn:hover {
+  background: #2ab7fa;
+}
